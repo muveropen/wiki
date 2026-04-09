@@ -1,14 +1,14 @@
 # Índice de la Wiki de LLM - Enfoque en Proyectos y IA
 
 Última actualización: 2026-04-09
-Total de fuentes ingeridas: 0
-Total de páginas: 1
+Total de fuentes ingeridas: 1
+Total de páginas: 12
 
 ## Proyectos Activos
 *(Seguimiento de tus proyectos personales y profesionales)*
 
 ## Novedades en IA
-*(Últimos avances, papers, releases y tendencias en inteligencia artificial)*
+- [[fuentes/2026-04-09_karpathy-autoresearch]] - AI agents running research on single-GPU nanochat training automatically
 
 ## Herramientas y Tecnologías
 *(Catálogo de frameworks, librerías, plataformas y utilidades relevantes)*
@@ -17,18 +17,16 @@ Total de páginas: 1
 *(Registro de tu trabajo diario y aprendizajes)*
 
 ## Fuentes
-*(Resúmenes de artículos, papers, documentación y clips web)*
+- [[fuentes/2026-04-09_karpathy-autoresearch]] - karpathy/autoresearch: AI agents running research on single-GPU nanochat training automatically
 
 ## Entidades
-*(Personas, organizaciones, lugares relevantes para tu trabajo)*
+- [[entidades/Andrej Karpathy]]
 
 ## Conceptos
-*(Conceptos de IA, programación, arquitecturas y metodologías)*
+- [[conceptos/Investigación autónoma de IA]]
 
 ## Síntesis y Análisis
-*(Análisis profundos, comparativas y conclusiones derivadas)*
+*(Aún no hay síntesis generadas)*
 
 ## Buenas Prácticas
-*(Lecciones aprendidas, convenciones y estándares adoptados)*
-
-*Esta es la página de inicio de tu Wiki de LLM. A medida que ingieras fuentes y desarrolles proyectos, estas se poblarán automáticamente con enlaces a las páginas relevantes.*
+*(Aún no hay buenas prácticas documentadas)*
