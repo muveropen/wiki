@@ -1,0 +1,199 @@
+{
+  "main": {
+    "id": "4e88a808e684b5cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "46b36684022b8f58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9f21a9db9693b05a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "4d94b9b59fbba279",
+    "type": "split",
+    "children": [
+      {
+        "id": "097711f874e3523a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7ac9feedea90661d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "20ebb580567dec95",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "23a7f5bdaabeab62",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "624a0787ff7b5910",
+    "type": "split",
+    "children": [
+      {
+        "id": "14af3df74d8d3ec8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bc07c2f7debaa589",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "8382755f94a30c73",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "625471a74c6c798b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "07efbb4b5ac410f7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "b23b124b08835a60",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "9f21a9db9693b05a",
+  "lastOpenFiles": [
+    "ESQUEMA_WIKI.md",
+    "wiki_generada/herramientas/index.md",
+    "Bienvenido.md",
+    "wiki_generada/resumenes_diarios/index.md",
+    "wiki_generada/resumenes_diarios/index.md.tmp.953381.1775716115825",
+    "wiki_generada/herramientas/index.md.tmp.953381.1775716097863",
+    "wiki_generada/ia_novedades/index.md",
+    "wiki_generada/ia_novedades/index.md.tmp.953381.1775716079936",
+    "wiki_generada/proyectos/index.md",
+    "wiki_generada/proyectos/index.md.tmp.953381.1775716051556",
+    "wiki_generada/buenas_practicas",
+    "wiki_generada/comparaciones",
+    "wiki_generada/sintesis",
+    "wiki_generada/fuentes",
+    "wiki_generada/conceptos",
+    "wiki_generada/entidades",
+    "wiki_generada/index.md"
+  ]
+}
